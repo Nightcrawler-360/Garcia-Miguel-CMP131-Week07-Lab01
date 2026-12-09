@@ -587,8 +587,6 @@ When `sum_of_numbers.py` runs, it must:
 * Test each program using the required test values.
 * Check spelling, capitalization, grammar, and punctuation.
 * Make sure all three programs run without errors.
-* Follow the course AI-use policy.
-* Record any AI assistance in `AI-Use-Report.md`.
 
 # Required Organization
 
